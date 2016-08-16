@@ -1,0 +1,6 @@
+Welcome to the Guante-MIDI wiki!
+
+Descripción
+
+Se plantea el diseño de un un instrumento musical, el cual permite al usuario interactuar con el equipo por medio de un guante. 
+Y mediante el movimiento de sus dedos activar diferentes sonidos, con una frecuencia y tono diferente para cada uno de los dedos; lo cual permitirá al usuario por medio de diferentes combinaciones de movimientos crear distintas melodías y ritmos. 
